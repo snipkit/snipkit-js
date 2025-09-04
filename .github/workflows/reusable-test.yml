@@ -38,7 +38,7 @@ jobs:
 
       # Language toolchains
       - name: Install Node
-        uses: actions/setup-node@v4.4.0
+        uses: actions/setup-node@v5
         with:
           node-version: ${{ matrix.node }}
 
