@@ -35,7 +35,7 @@ jobs:
 
       # Language toolchains
       - name: Install Node
-        uses: actions/setup-node@v4.4.0
+        uses: actions/setup-node@v6
         with:
           node-version: 20
 
@@ -81,7 +81,7 @@ jobs:
 
       # Language toolchains
       - name: Install Node
-        uses: actions/setup-node@v4.4.0
+        uses: actions/setup-node@v6
         with:
           node-version: 20
 
@@ -127,7 +127,7 @@ jobs:
 
       # Language toolchains
       - name: Install Node
-        uses: actions/setup-node@v4.4.0
+        uses: actions/setup-node@v6
         with:
           node-version: 20
 
@@ -173,7 +173,7 @@ jobs:
 
       # Language toolchains
       - name: Install Node
-        uses: actions/setup-node@v4.4.0
+        uses: actions/setup-node@v6
         with:
           node-version: 20
 
@@ -219,7 +219,7 @@ jobs:
 
       # Language toolchains
       - name: Install Node
-        uses: actions/setup-node@v4.4.0
+        uses: actions/setup-node@v6
         with:
           node-version: 20
 
@@ -268,7 +268,7 @@ jobs:
 
       # Language toolchains
       - name: Install Node
-        uses: actions/setup-node@v4.4.0
+        uses: actions/setup-node@v6
         with:
           node-version: 20
 
@@ -317,7 +317,7 @@ jobs:
 
       # Language toolchains
       - name: Install Node
-        uses: actions/setup-node@v4.4.0
+        uses: actions/setup-node@v6
         with:
           node-version: 20
 
@@ -366,7 +366,7 @@ jobs:
 
       # Language toolchains
       - name: Install Node
-        uses: actions/setup-node@v4.4.0
+        uses: actions/setup-node@v6
         with:
           node-version: 20
 
@@ -415,7 +415,7 @@ jobs:
 
       # Language toolchains
       - name: Install Node
-        uses: actions/setup-node@v4.4.0
+        uses: actions/setup-node@v6
         with:
           node-version: 20
 
@@ -466,7 +466,7 @@ jobs:
 
       # Language toolchains
       - name: Install Node
-        uses: actions/setup-node@v4.4.0
+        uses: actions/setup-node@v6
         with:
           node-version: 20
 
@@ -520,7 +520,7 @@ jobs:
 
       # Language toolchains
       - name: Install Node
-        uses: actions/setup-node@v4.4.0
+        uses: actions/setup-node@v6
         with:
           node-version: 20
 
@@ -571,7 +571,7 @@ jobs:
 
       # Language toolchains
       - name: Install Node
-        uses: actions/setup-node@v4.4.0
+        uses: actions/setup-node@v6
         with:
           node-version: 20
 
@@ -620,7 +620,7 @@ jobs:
 
       # Language toolchains
       - name: Install Node
-        uses: actions/setup-node@v4.4.0
+        uses: actions/setup-node@v6
         with:
           node-version: 20
 
@@ -672,7 +672,7 @@ jobs:
 
       # Language toolchains
       - name: Install Node
-        uses: actions/setup-node@v4.4.0
+        uses: actions/setup-node@v6
         with:
           node-version: 20
 
@@ -724,7 +724,7 @@ jobs:
 
       # Language toolchains
       - name: Install Node
-        uses: actions/setup-node@v4.4.0
+        uses: actions/setup-node@v6
         with:
           node-version: 20
 
@@ -773,7 +773,7 @@ jobs:
 
       # Language toolchains
       - name: Install Node
-        uses: actions/setup-node@v4.4.0
+        uses: actions/setup-node@v6
         with:
           node-version: 20
 
@@ -822,7 +822,7 @@ jobs:
 
       # Language toolchains
       - name: Install Node
-        uses: actions/setup-node@v4.4.0
+        uses: actions/setup-node@v6
         with:
           node-version: 20
 
@@ -871,7 +871,7 @@ jobs:
 
       # Language toolchains
       - name: Install Node
-        uses: actions/setup-node@v4.4.0
+        uses: actions/setup-node@v6
         with:
           node-version: 20
 
@@ -914,7 +914,7 @@ jobs:
 
       # Language toolchains
       - name: Install Node
-        uses: actions/setup-node@v4.4.0
+        uses: actions/setup-node@v6
         with:
           node-version: 20
 
@@ -966,7 +966,7 @@ jobs:
 
       # Language toolchains
       - name: Install Node
-        uses: actions/setup-node@v4.4.0
+        uses: actions/setup-node@v6
         with:
           node-version: 20
 
@@ -1015,7 +1015,7 @@ jobs:
 
       # Language toolchains
       - name: Install Node
-        uses: actions/setup-node@v4.4.0
+        uses: actions/setup-node@v6
         with:
           node-version: 20
 
@@ -1061,7 +1061,7 @@ jobs:
 
       # Language toolchains
       - name: Install Node
-        uses: actions/setup-node@v4.4.0
+        uses: actions/setup-node@v6
         with:
           node-version: 20
 
@@ -1101,7 +1101,7 @@ jobs:
 
       # Language toolchains
       - name: Install Node
-        uses: actions/setup-node@v4.4.0
+        uses: actions/setup-node@v6
         with:
           node-version: 20
 
@@ -1142,7 +1142,7 @@ jobs:
 
       # Language toolchains
       - name: Install Node
-        uses: actions/setup-node@v4.4.0
+        uses: actions/setup-node@v6
         with:
           node-version: 20
 
